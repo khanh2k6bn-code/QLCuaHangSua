@@ -106,7 +106,7 @@ QLCuaHangSuaVinamilk/
 
 ---
 
-## 3. Thiết kế Cơ sở dữ liệu (11 bảng chuẩn 3NF)
+## 3. Thiết kế Cơ sở dữ liệu
 
 Cơ sở dữ liệu **`QLCuaHangSuaVinamilk`** được chuẩn hóa đạt chuẩn **3NF**, gồm 11 bảng liên kết chặt chẽ:
 
@@ -131,7 +131,7 @@ Cơ sở dữ liệu **`QLCuaHangSuaVinamilk`** được chuẩn hóa đạt chu
 
 ---
 
-## 4. Tài khoản đăng nhập mặc định (Seed Data)
+## 4. Tài khoản đăng nhập mặc định 
 
 Tất cả tài khoản mẫu đều có mật khẩu mặc định là **`123456`** (đã băm SHA-256 trong CSDL):
 
